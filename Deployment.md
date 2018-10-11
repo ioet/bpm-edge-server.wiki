@@ -28,5 +28,5 @@ docker rmi 524819651720.dkr.ecr.us-east-1.amazonaws.com/bpm-edge-server:latest
 ```
 4. Download and run the latest version of the docker image
 ```
-docker run -p 9081:9081 -d 524819651720.dkr.ecr.us-east-1.amazonaws.com/bpm-edge-server:latest
+docker run -p 9081:9081 -e "SPRING_PROFILES_ACTIVE=aws"  -d 524819651720.dkr.ecr.us-east-1.amazonaws.com/bpm-edge-server:latest
 ```
